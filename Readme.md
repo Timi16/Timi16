@@ -1,36 +1,39 @@
-<h1 align="center">Hi, I'm Timilehin Olowu</h1>
+<h1 align="center">Hi, I'm Timilehin Olowu 👋</h1>
 
-<h3 align="center">
-Software Engineer building Wheelers
-</h3>
+<h3 align="center">Backend &amp; Blockchain Engineer · Open Source Maintainer</h3>
 
 <p align="center">
-I build scalable web platforms, backend systems, and blockchain-powered products with a strong focus on reliability, clean architecture, performance, and real-world user experience.
-</p>
-
-<p align="center">
-Currently building <strong>Wheelers</strong>, a modern mobility platform focused on fixed pricing, cleaner ride booking, electric mobility, and seamless digital payments.
+I just really like building things — the kind of backend systems, on-chain infrastructure, and developer tooling that other software quietly depends on.
 </p>
 
 ---
 
-## About Me
+## About me
 
-I am a full-stack and blockchain software engineer based in Lagos, Nigeria.
+I'm a software engineer from Lagos 🇳🇬 who lives at the intersection of **backend engineering** and **Web3** — scalable APIs, distributed services, smart contracts, and the unglamorous infrastructure that keeps them reliable.
 
-My work sits at the intersection of product engineering, backend infrastructure, Web3, and applied software architecture. I enjoy building systems that are not just functional, but reliable, scalable, secure, and easy to use.
+A lot of my energy goes into **open source**: I maintain developer tooling across the **Stellar**, **Arbitrum**, and **Zcash** ecosystems, and I'm a **top 12 contributor to Zingolib**. I care about clean architecture, systems that don't fall over under load, and code the next person can actually read.
 
-I have experience working across frontend, backend, databases, developer tooling, smart contracts, and production-grade Web3 systems. I care deeply about clean code, strong engineering foundations, and products that solve real problems.
+If it's low-level, hard, or makes a product genuinely better — I'm in.
 
 ---
 
-## Current Focus
+## What I'm working on
 
-- Building Wheelers, a next-generation ride-hailing and mobility platform
-- Designing scalable backend systems for real-time products
-- Working with TypeScript, Node.js, React, Next.js, PostgreSQL, Redis, and Docker
-- Building blockchain and payment infrastructure using Solidity, Ethers.js, Rust, and Web3 tooling
-- Exploring clean architecture, event-driven systems, system design, and secure financial applications
+- 🛠️ Maintaining open-source dev tooling across **Stellar / Soroban**, **Arbitrum**, and **Zcash**
+- ⚙️ Building scalable backend systems &amp; APIs for real-time, fintech, and decentralized products
+- ⛓️ Writing smart contracts and on-chain infrastructure in **Solidity** and **Rust**
+- 📐 Going deep on system design, event-driven architecture, and secure financial applications
+
+---
+
+## Open Source &amp; Protocol Work
+
+- **[Stylus Trace](https://github.com/CreativesOnchain/Stylus-Trace)** — Lead engineer on an **Arbitrum-funded grant**: tracing &amp; debugging tooling for Arbitrum Stylus smart contracts (Rust).
+- **[Soroban Debugger](https://github.com/Timi16/soroban-debugger)** — Maintainer of a debugging toolkit for Stellar Soroban contracts · **130+ contributors · 150 forks**.
+- **[XLM-ENS](https://github.com/Soroban-Ens/xlm-ens)** — Maintainer of an ENS-style naming service for the Stellar/Soroban ecosystem.
+- **[Zingolib &amp; Zcash Infra](https://github.com/zingolabs)** — **Top 12 contributor**; backend &amp; infra work across the Zingo wallet, Zaino indexing, and the Zebra node.
+- **Zcash Foundation** — Built **ZecKit**, a developer toolkit for local setup, orchestration, and testing of Zcash infrastructure.
 
 ---
 
@@ -46,23 +49,16 @@ I have experience working across frontend, backend, databases, developer tooling
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" width="42" height="42" alt="Solidity" />
 </p>
 
-### Frontend
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42" height="42" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="42" height="42" alt="Next.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="42" height="42" alt="Angular" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS" />
-</p>
-
-### Backend and Infrastructure
+### Backend &amp; Infrastructure
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="42" height="42" alt="NestJS" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="42" height="42" alt="Express" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="42" height="42" alt="Django" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="42" height="42" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="42" height="42" alt="Redis" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="42" height="42" alt="Kubernetes" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="42" height="42" alt="AWS" />
 </p>
 
 ### Databases
@@ -70,6 +66,7 @@ I have experience working across frontend, backend, databases, developer tooling
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="42" height="42" alt="MongoDB" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="42" height="42" alt="Redis" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="42" height="42" alt="Firebase" />
 </p>
 
@@ -83,23 +80,15 @@ I have experience working across frontend, backend, databases, developer tooling
 
 ---
 
-## What I Build
-
-- Scalable backend APIs
-- Real-time web applications
-- Payment and fintech systems
-- Blockchain applications and smart contracts
-- Admin dashboards and internal tools
-- Developer tooling and infrastructure
-- Product-focused frontend experiences
-
----
-
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Timi16&show_icons=false&theme=radical" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Timi16&show_icons=true&theme=radical" alt="GitHub Stats" height="165" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Timi16&theme=radical" alt="GitHub Streak" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Timi16&layout=compact&theme=radical&langs_count=8" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -115,11 +104,11 @@ I have experience working across frontend, backend, databases, developer tooling
   ·
   <a href="https://github.com/Timi16">GitHub</a>
   ·
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">LinkedIn</a>
+  <a href="https://linkedin.com/in/timilehin-olowu">LinkedIn</a>
+  ·
+  <a href="https://leetcode.com/u/TimmyOlowu/">LeetCode</a>
 </p>
 
 ---
 
-<p align="center">
-  Building reliable software, scalable systems, and products people can actually use.
-</p>
+<p align="center"><i>Building reliable software, scalable systems, and products people can actually use.</i></p>
