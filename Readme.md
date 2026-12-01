@@ -1,5 +1,4 @@
 
-<h1 align="center">Hi, I'm Timilehin Olowu 👋</h1>
 
 <h3 align="center">Backend &amp; Blockchain Engineer · Open Source Maintainer</h3>
 
